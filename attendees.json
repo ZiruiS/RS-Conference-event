@@ -1,0 +1,8 @@
+{
+  "attendees": {
+    "6": ["Zirui Song", "Alice Chen"],
+    "10": ["Bob Martin", "Zirui Song"],
+    "13": ["Alice Chen"],
+    "25": ["Zirui Song", "Bob Martin", "Carol White"]
+  }
+}
